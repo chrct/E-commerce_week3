@@ -1,0 +1,21 @@
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4a3d1;
+}
+.product{
+  background: rgb(231, 231, 231);
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.app{
+   margin: auto;
+  padding: 20px;
+}
+button{
+  margin-top: 8px;
+  padding: 8px 12px;
+  background-color: #93de90;
+}
